@@ -17,7 +17,8 @@
 #define SHUTDOWN_SCRIPT "sudo poweroff"
 
 /* appearance */
-#define ICONSIZE 		              24   	    /* bar icon size */
+// #define ICONSIZE 		              24   	    /* bar icon size (1920x1080) */
+#define ICONSIZE 		              48   	    /* bar icon size (4K) */
 #define ICONSPACING 		          10 	    /* bar: space between icon and title */
 static unsigned int borderpx        = 1;        /* border pixel of windows */
 static unsigned int snap            = 32;       /* snap pixel */
@@ -32,7 +33,7 @@ static const    int vertpad         = 10;       /* vertical padding of bar */
 static const    int sidepad         = 10;       /* horizontal padding of bar */
 static const    int swallowfloating = 0;        /* 1 means swallow floating windows by default */
 static const    int swterminheritfs = 1;        /* 1 terminal inherits fullscreen on unswallow, 0 otherwise */
-static const char   mainfont[]        = "JetBrainsMono Nerd Font:pixelsize=22:antialias=true:autohint=true";
+static const char   mainfont[]        = "JetBrainsMono Nerd Font:size=16:antialias=true:autohint=true";
 static const char   *fonts[]          = { mainfont };
 /* colors; currently overwritten via xresources */
 static char         normbgcolor[]     = "#222222";
