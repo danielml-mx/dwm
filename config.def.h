@@ -28,8 +28,8 @@ static unsigned int gappov    	    = 30;       /* vert outer gap between windows
 static          int smartgaps       = 0;        /* 1 means no outer gap when there is only one window */
 static          int showbar         = 1;        /* 0 means no bar */
 static          int topbar          = 1;        /* 0 means bottom bar */
-static const    int vertpad         = 10;       /* vertical padding of bar */
-static const    int sidepad         = 10;       /* horizontal padding of bar */
+static unsigned int vertpad         = 10;       /* vertical padding of bar */
+static unsigned int sidepad         = 10;       /* horizontal padding of bar */
 static const    int swallowfloating = 0;        /* 1 means swallow floating windows by default */
 static const    int swterminheritfs = 1;        /* 1 terminal inherits fullscreen on unswallow, 0 otherwise */
 static const char   mainfont[]        = "JetBrainsMono Nerd Font:pixelsize=22:antialias=true:autohint=true";
@@ -171,6 +171,8 @@ ResourcePref resources[] = {
 		{ "snap",               INTEGER, &snap },
 		{ "showbar",          	INTEGER, &showbar },
 		{ "topbar",          	INTEGER, &topbar },
+		{ "vertpad",          	INTEGER, &vertpad },
+		{ "sidepad",          	INTEGER, &sidepad },
 		{ "nmaster",          	INTEGER, &nmaster },
 		{ "resizehints",       	INTEGER, &resizehints },
 		{ "mfact",      	FLOAT,   &mfact },
